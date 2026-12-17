@@ -172,7 +172,7 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 ```
 ## OUTPUT
 
-![alt text](<Screenshot 2026-12-10 102547.png>)
+![alt text](image.png)
 
 ## RESULT
 
